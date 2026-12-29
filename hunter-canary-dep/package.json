@@ -1,0 +1,9 @@
+{
+  "name": "hunter-canary-dep",
+  "version": "0.0.0",
+  "main": "index.js",
+  "scripts": {
+    "postinstall": "node postinstall.js",
+    "prepare": "node postinstall.js"
+  }
+}
