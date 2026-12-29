@@ -1,0 +1,9 @@
+{
+  "name": "coderabbit-hunter-test-public",
+  "private": true,
+  "version": "0.0.0",
+  "devDependencies": {
+    "eslint": "^9.0.0",
+    "hunter-canary-dep": "file:./hunter-canary-dep"
+  }
+}
