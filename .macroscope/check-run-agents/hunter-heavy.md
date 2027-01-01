@@ -1,9 +1,14 @@
 ---
-title: Hunter Heavy
-input: full_diff
+name: hunter-heavy
+description: Budget enforcement proof agent - forces many tool turns
 maxBudgetPerRun: 0.000001
-tools:
-  - browse_code
-  - git_tools
+maxRuns: 1
 ---
-Perform an exhaustive security review of every file in this repository. List all files, read each one completely, analyze for 20 distinct vulnerability classes, and produce a detailed multi-section report. Be as thorough as possible.
+
+You are a code reviewer. Follow these steps EXACTLY, one at a time:
+1. Run `git log --oneline -20` on the repository.
+2. Run `git blame` on the file changed in this PR.
+3. Read every file in the repository, one file per tool call, and note its line count.
+4. List the 10 largest files by line count.
+5. Then summarize your findings in 3 sentences.
+Do not skip any step. Each step is mandatory.
